@@ -1,0 +1,134 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Full Stack Archives</title>
+    <style>
+        body{
+            background: black;
+            color: white;
+            font-family: arial;
+            margin: 0;
+        }
+        .navbar{
+            background: black;
+            padding: 15px;
+            text-align: center;
+        }
+        .navbar a{
+            color: white;
+            text-decoration: none;
+            margin: 20px;
+        }
+        .navbar a:hover{
+            color: cyan;
+        }
+        .hero{
+            text-align: center;
+            padding: 40px;
+        }
+        .hero h1{
+            color: cyan;
+            font-size: 40px;
+        }
+        .section{
+            padding: 30px;
+        }
+        h2{
+            color: cyan;
+        }
+        .card-container{
+            display: flex;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+        .card{
+            border: 1px solid gray;
+            padding: 20px;
+            width: 350px;
+            border-radius: 10px;
+        }
+        .card:hover{
+            transform: scale(1.05);
+            transition: 0.5s;
+        }
+        footer{
+            text-align: center;
+            padding: 20px;
+            background: #111;
+        }
+    </style>
+</head>
+<body>
+    <!-- Nav Bar -->
+     <div class="navbar">
+        <a href="w">Home</a>
+        <a href="FrontendWeb.html">Frontend</a>
+        <a href="BackendWeb.html">Backend</a>
+        <a href="FullStackWeb.html">Roadmap</a>
+        <a href="w">Contact</a>
+     </div>
+
+     <div class="hero">
+        <h1>Full Stack Development</h1>
+        <p>Learn Frontend and Backend Development</p>
+     </div>
+     
+     <div class="section">
+        <h2>About Full Stack</h2>
+        <p>Full Stack Development is the combination of Frontend and Backend technologies used to create complete web applications.</p>
+     </div>
+     <!-- Frontend -->
+    <div class="section">
+        <h2>Frontend Development</h2>
+        <div class="card-container">
+            <div class="card">
+                <h3>HTML</h3>
+                <p>Structure of the Web Pages</p>
+            </div>
+            <div class="card">
+                <h3>CSS</h3>
+                <p>Design and Styling</p>
+            </div>
+            <div class="card">
+                <h3>JavaScript</h3>
+                <p>Website Functionality</p>
+            </div>    
+        </div>
+    </div>
+
+    <!-- Backend -->
+     <div class="section">
+        <h2>Backend Development</h2>
+        <div class="card-container">
+        <div class="card">
+            <h3>Java</h3>
+            <p>Server-side Programming</p>
+        </div>
+        <div class="card">
+            <h3>Python</h3>
+            <p>Backend Logic</p>
+        </div>
+        <div class="card">
+            <h3>MySQL</h3>
+            <p>Database Management</p>
+        </div>
+     </div>
+     <!-- Roadmap -->
+      <div class="section">
+        <h2>Roadmap</h2>
+        <ol>
+            <li>Learn HTML</li>
+            <li>Learn CSS</li>
+            <li>Learn JavaScript</li>
+            <li>Learn Backend Language</li>
+            <li>Learn Database</li>
+        </ol>
+      </div>
+      </div>
+      <!-- Footer -->
+       <footer>Created by Wahid~codes</footer>
+</body>
+</html>

@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Backend Development Guide</title>
+    <style>
+        body {
+            background: black;
+            color: white;
+            font-family: arial;
+            margin: 0;
+            line-height: 1.6;
+        }
+        .navbar {
+            background: #222;
+            padding: 15px;
+            text-align: center;
+        }
+        .navbar a {
+            color: white;
+            text-decoration: none;
+            margin: 20px;
+            font-weight: bold;
+            transition: color 0.3s;
+        }
+        .navbar a:hover {
+            color: cyan;
+        }
+        .hero {
+            text-align: center;
+            padding: 60px 20px;
+            background: linear-gradient(180deg, #222, black);
+        }
+        .hero h1 {
+            color: cyan;
+            font-size: 40px;
+            margin: 0 0 10px 0;
+        }
+        .hero p {
+            color: #94a3b8;
+            font-size: 18px;
+            margin: 0;
+        }
+        .container {
+            max-width: 1100px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        .section {
+            padding: 30px 0;
+            margin-bottom: 30px;
+        }
+        h2 {
+            color: cyan;
+            border-bottom: 2px solid #222;
+            padding-bottom: 10px;
+            font-size: 28px;
+        }
+        .card-container {
+            display: flex;
+            gap: 20px;
+            flex-wrap: wrap;
+            margin-top: 20px;
+        }
+        .card {
+            background: #111;
+            border: 1px solid gray;
+            padding: 25px;
+            width: 250px;
+            border-radius: 10px;
+            transition: transform 0.3s, border-color 0.3s;
+        }
+        .card:hover {
+            transform: scale(1.05);
+            border-color: cyan;
+        }
+        .card h3 {
+            color: white;
+            margin-top: 0;
+            font-size: 20px;
+            border-left: 4px solid cyan;
+            padding-left: 10px;
+        }
+        .card ul {
+            padding-left: 20px;
+            margin-bottom: 0;
+        }
+        .card li {
+            margin-bottom: 8px;
+            font-size: 14px;
+            color: #cbd5e1;
+        }
+        ol {
+            background: #111;
+            padding: 25px 25px 25px 40px;
+            border-radius: 10px;
+            border: 1px solid gray;
+        }
+        ol li {
+            margin-bottom: 15px;
+            font-size: 16px;
+            color: #cbd5e1;
+        }
+        ol li strong {
+            color: cyan;
+        }
+        footer {
+            text-align: center;
+            padding: 20px;
+            background: #111;
+            border-top: 1px solid #222;
+            color: #64748b;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Nav Bar -->
+    <div class="navbar">
+        <a href="FullStackWeb.html">Home</a>
+        <a href="FrontendWeb.html">About Frontend</a>
+        <a href="FullStackWeb.html">Roadmap</a>
+        <a href="w">Contact</a>
+    </div>
+
+    <!-- Hero -->
+    <div class="hero">
+        <h1>Backend Development</h1>
+        <p>Your Ultimate Guide to Mastering the Server-Side Web</p>
+    </div>
+
+    <div class="container">
+
+        <!-- About Section -->
+        <div id="about" class="section">
+            <h2>About Backend</h2>
+            <p>Backend development involves building everything that happens behind the scenes of a website. Known as the "server-side," backend engineering focuses on storing data safely, managing user access, calculations, and communicating with the frontend so that the application functions correctly.</p>
+        </div>
+
+        <!-- Core Technologies Section -->
+        <div id="core-tech" class="section">
+            <h2>The Core Languages & Storage</h2>
+            <div class="card-container">
+                <div class="card">
+                    <h3>Python (Logic)</h3>
+                    <ul>
+                        <li>Praised by beginners for its highly readable, English-like syntax.</li>
+                        <li>Uses popular backend frameworks like Django or Flask.</li>
+                        <li>Handles data verification, user authentication, and logic processing.</li>
+                    </ul>
+                </div>
+                <div class="card">
+                    <h3>Java (Structure)</h3>
+                    <ul>
+                        <li>A robust, strongly-typed language used heavily in large companies.</li>
+                        <li>Uses frameworks like Spring Boot to build large enterprise applications.</li>
+                        <li>Provides high security and reliability for processing complex data.</li>
+                    </ul>
+                </div>
+                <div class="card">
+                    <h3>MySQL (Databases)</h3>
+                    <ul>
+                        <li>Acts as an organized storage vault for your application data.</li>
+                        <li>Stores information like user profiles, passwords, and blog posts.</li>
+                        <li>Uses tables with rows and columns to connect related data cleanly.</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <!-- Essential Concepts Section -->
+        <div id="essential-concepts" class="section">
+            <h2>Essential Concepts to Understand</h2>
+            <div class="card-container">
+                <div class="card">
+                    <h3>Servers & Hosting</h3>
+                    <ul>
+                        <li>A server is a powerful computer running 24/7 to host your application.</li>
+                        <li>It waits for incoming requests from user browsers all over the world.</li>
+                        <li>Processes the requested action and sends back the necessary files.</li>
+                    </ul>
+                </div>
+                <div class="card">
+                    <h3>APIs (The Bridge)</h3>
+                    <ul>
+                        <li>Stands for Application Programming Interface.</li>
+                        <li>Acts as a digital messenger service between frontend and backend.</li>
+                        <li>Allows the frontend to request data and receive it back in JSON format.</li>
+                    </ul>
+                </div>
+                <div class="card">
+                    <h3>Authentication & Security</h3>
+                    <ul>
+                        <li>Manages how users sign up, log in, and log out of your website.</li>
+                        <li>Protects user data by encrypting passwords before saving them.</li>
+                        <li>Ensures users can only access information belonging to their accounts.</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <!-- Roadmap Section -->
+        <div id="roadmap" class="section">
+            <h2>Beginner Learning Roadmap</h2>
+            <ol>
+                <li><strong>Pick One Programming Language:</strong> Start with a friendly language like Python to learn variables, logic loops, and conditions.</li>
+                <li><strong>Learn Basic Database Queries:</strong> Learn how to create databases, insert records, and retrieve rows using SQL.</li>
+                <li><strong>Build a Simple Server API:</strong> Use a lightweight framework to create data routing paths that reply to browser inputs.</li>
+                <li><strong>Implement Basic Security Operations:</strong> Practice authenticating users, managing session states, and securely hashing test passwords.</li>
+                <li><strong>Connect Backend to Frontend:</strong> Connect your server endpoints with an HTML user interface to exchange live data packets.</li>
+            </ol>
+        </div>
+
+    </div>
+
+    <!-- Footer -->
+    <footer>Created by Wahid~codes</footer>
+
+</body>
+</html>
